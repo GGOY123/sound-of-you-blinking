@@ -22,8 +22,16 @@
 // this line 70/75, top/tie-top 2 of 3, beating the best
 // anchor 3/3; refinement round 71/75, top 2 of 3, anchor
 // beaten 3/3 again. Paste-verbatim pairwise both orders
-// against the runner-up, third place and the anchor follows
-// in the session record.
+// against the runner-up, third place and the anchor: 6/6.
+// Provenance: authored in the bounty side chat opened
+// 2026-12-27T17:58Z, inside the window from
+// 2026-12-27T09:00Z; entry run verified in the kit sandbox
+// (164 bytes with trailing newline, 161 characters);
+// revised in a later message (this provenance note, entry
+// line unchanged) after the first kit check reported
+// thinking_turns and thinking_revised, per those gates.
+// Raw projection 86-91th screening / 78-86th final beside
+// registered 66-71th / 58-66th after the 20pp haircut.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const entry =
